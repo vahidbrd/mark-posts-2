@@ -20,10 +20,7 @@ if (! defined('WPINC')) {
 function get_marker_stats()
 {
     // attempt to get the stats from the transient
-    $transient_data = get_transient('marker_posts_stats');
-    if ($transient_data) {
-        return $transient_data;
-    }
+ 
 
     $markers = get_terms(['taxonomy' => 'marker']);
     $mark_posts_posttypes = get_option('mark_posts_settings')['mark_posts_posttypes'];
@@ -78,3 +75,5 @@ function get_marker_stats()
 }
 
 echo get_marker_stats();
+
+
